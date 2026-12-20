@@ -8,6 +8,12 @@ The same name on two servers is two separate records. Search a name to see both.
 
 This is a starting point. Copy it, run your own copy, and change it.
 
+![Home page, with the four servers and the time of the last poll](screenshots/home.png)
+
+![Search for a name, showing the record from each server](screenshots/search.png)
+
+![Character page, with the job history each server's page showed](screenshots/character.png)
+
 ## What you need
 
 Python 3.11 or newer. There are no extra packages.
